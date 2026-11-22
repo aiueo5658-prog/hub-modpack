@@ -1,0 +1,11 @@
+# MOD鯖（Minecraft 1.20.1 / Fabric）の MOD 一覧
+# 1行に1つ、Modrinth の MOD 名（URL の最後の部分）と、どこに入れるかを書く。
+#   both   = 鯖と参加者の両方
+#   server = 鯖だけ
+#   client = 参加者だけ
+# 例: https://modrinth.com/mod/sodium なら「sodium client」
+# 保存すると GitHub が自動で最新版を探して一覧を作り直し、鯖は次の起動で入れ替わる。
+
+fabric-api both
+fabricproxy-lite server
+worldedit both

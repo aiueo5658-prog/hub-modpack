@@ -1,0 +1,16 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "082e2873d9ae8028f05b83faef766805816b5a6452e8bf5d2ab67fc25dd2acb9"
+metafile = true
+
+[[files]]
+file = "mods/fabricproxy-lite.pw.toml"
+hash = "2e505480c06836448dfe277bdf93d184ca1aca821291574ddd3fccfe9f0ca387"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "b23edcb881ffddc30b8467b9c124b9ca2474df0d0de73b6da4099704a2e2e90e"
+metafile = true
