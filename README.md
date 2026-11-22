@@ -17,6 +17,6 @@ MOD鯖（Minecraft Java 1.20.1 / Fabric）で使う MOD の一覧です。
 2. [packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/latest) をダウンロードし、インスタンスの `.minecraft` フォルダーに入れる
 3. インスタンスの「編集」→「設定」→「カスタムコマンド」→「起動前コマンド」に次を入れる
    ```
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/aiueo5658-prog/hub-modpack/main/pack.toml
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/aiueo5658-prog/hub-modpack/refs/heads/main/pack.toml
    ```
 4. 起動するたびに、鯖と同じ MOD が自動でそろいます
