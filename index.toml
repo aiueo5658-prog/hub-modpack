@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "mods/fabric-api.pw.toml"
-hash = "082e2873d9ae8028f05b83faef766805816b5a6452e8bf5d2ab67fc25dd2acb9"
+hash = "ac5b04f013ad9e8d3ee71804934958e8817ad8365026c5fb0c6f84aed248e2c6"
 metafile = true
 
 [[files]]
